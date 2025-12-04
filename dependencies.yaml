@@ -3,5 +3,5 @@ dependencies:
     ref: 422affe3cb6887381a04871d61b591c428bdb832
     required: true
   ../tqtc-qtwebengine:
-    ref: 1f7c9fb08eea4ce59936d8cf7d31db85b807c028
+    ref: 222b985caf892fd7a346ffd26d6b496b15dd2307
     required: false
