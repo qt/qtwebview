@@ -88,7 +88,7 @@ QUrl QWebViewLoadingInfo::url() const
     \value Started The page is currently loading.
     \value Succeeded The page was loaded successfully.
     \value Failed The page could not be loaded.
-    \value Stopped The page load was stoped.
+    \value Stopped The page load was stopped.
 
     \sa {QWebView::loadingChanged()}
 */

@@ -43,6 +43,7 @@ QUrl QQuickWebViewLoadRequest::url() const
     This enumeration represents the load status of a web page load request.
 
     \value WebView.LoadStartedStatus The page is currently loading.
+    \value WebView.LoadStoppedStatus The page load was stopped.
     \value WebView.LoadSucceededStatus The page was loaded successfully.
     \value WebView.LoadFailedStatus The page could not be loaded.
 
