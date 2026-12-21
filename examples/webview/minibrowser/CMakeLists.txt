@@ -4,8 +4,6 @@
 cmake_minimum_required(VERSION 3.16)
 project(minibrowser LANGUAGES CXX)
 
-set(CMAKE_AUTOMOC ON)
-
 if(NOT DEFINED INSTALL_EXAMPLESDIR)
     set(INSTALL_EXAMPLESDIR "examples")
 endif()
@@ -13,6 +11,8 @@ endif()
 set(INSTALL_EXAMPLEDIR "${INSTALL_EXAMPLESDIR}/webview/minibrowser")
 
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Qml Quick WebView)
+
+qt_standard_project_setup()
 
 qt_add_executable(minibrowser
     main.cpp
@@ -23,7 +23,7 @@ set_target_properties(minibrowser PROPERTIES
     MACOSX_BUNDLE TRUE
 )
 
-target_link_libraries(minibrowser PUBLIC
+target_link_libraries(minibrowser PRIVATE
     Qt6::Core
     Qt6::Gui
     Qt6::Qml
@@ -41,7 +41,7 @@ set(qml_resource_files
     "main.qml"
 )
 
-qt6_add_resources(minibrowser "qml"
+qt_add_resources(minibrowser "qml"
     PREFIX
         "/"
     BASE
