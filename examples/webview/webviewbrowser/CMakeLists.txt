@@ -17,7 +17,7 @@ set_target_properties(webviewbrowser PROPERTIES
     MACOSX_BUNDLE TRUE
 )
 
-target_link_libraries(webviewbrowser PUBLIC
+target_link_libraries(webviewbrowser PRIVATE
     Qt6::Core
     Qt6::Widgets
     Qt6::WebView
