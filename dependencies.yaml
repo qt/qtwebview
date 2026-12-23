@@ -1,4 +1,4 @@
 dependencies:
   ../qtdeclarative:
-    ref: e15c0c185c49b0e1dcb563fee5c7755f91989b24
+    ref: 49b2f0062096d9f7155b91588187d45b3c6cdf65
     required: true
